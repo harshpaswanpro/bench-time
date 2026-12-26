@@ -51,3 +51,5 @@ npm install && npm run build
 Everything except the rough plant size is made up (`config.yml`). I had no company data. Real customers may not agree to wait, some standards need the full test, and one design is usually tested on several samples at once. A real trial would start with a list of the designs that are waiting now, their orders and their test lengths.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
