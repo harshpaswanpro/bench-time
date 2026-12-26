@@ -1,5 +1,7 @@
 # Bench time
 
+> **Which motor goes on the test rig first?** The right order gives 53 lakh motors in a year, against 30 lakh. That is like buying two more rigs.
+
 A motor plant is mostly empty. Customers want its motors, but every design must first pass a life test that takes weeks. There are only a few test rigs. Which design should go first?
 
 **[Open the test chamber](https://harshpaswanpro.github.io/bench-time/)**
